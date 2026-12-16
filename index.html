@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Links</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b, #312e81);
+    color: white;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 420px;
+    padding: 40px 25px;
+    text-align: center;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 25px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+}
+
+.profile {
+    width: 85px;
+    height: 85px;
+    margin: auto auto 20px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg,#3b82f6,#9333ea);
+    font-size: 35px;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.description {
+    color: #cbd5e1;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.link {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 17px;
+    margin: 15px 0;
+    text-decoration: none;
+    color: white;
+    background: rgba(255,255,255,0.09);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.link:hover {
+    transform: translateY(-4px);
+    background: rgba(255,255,255,0.17);
+}
+
+.icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255,255,255,0.12);
+    border-radius: 12px;
+    font-size: 23px;
+}
+
+.link-text {
+    text-align: left;
+}
+
+.link-text strong {
+    display: block;
+    font-size: 15px;
+}
+
+.link-text small {
+    display: block;
+    color: #cbd5e1;
+    margin-top: 5px;
+}
+
+footer {
+    margin-top: 30px;
+    font-size: 12px;
+    color: #94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="profile">M</div>
+
+    <h1>My Links</h1>
+
+    <p class="description">
+        Find my files and connect with me.
+    </p>
+
+    <!-- GOOGLE DRIVE LINK -->
+    <a class="link"
+       href="YOUR_GOOGLE_DRIVE_LINK"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        <div class="icon">📁</div>
+
+        <div class="link-text">
+            <strong>Google Drive</strong>
+            <small>Access my shared files</small>
+        </div>
+    </a>
+
+    <!-- FACEBOOK PROFILE LINK -->
+    <a class="link"
+       href="YOUR_FACEBOOK_LINK"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        <div class="icon">ⓕ</div>
+
+        <div class="link-text">
+            <strong>Facebook</strong>
+            <small>Visit my Facebook profile</small>
+        </div>
+    </a>
+
+    <footer>
+        Thanks for visiting ❤️
+    </footer>
+
+</div>
+
+</body>
+  </html>
