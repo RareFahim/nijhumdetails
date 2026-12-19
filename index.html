@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0f172a">
 <title>My Links</title>
 
 <style>
@@ -18,27 +19,27 @@ body {
     justify-content: center;
     align-items: center;
     font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #0f172a, #1e293b, #312e81);
+    background: linear-gradient(135deg,#0f172a,#1e293b,#312e81);
     color: white;
     padding: 20px;
 }
 
 .container {
     width: 100%;
-    max-width: 420px;
-    padding: 40px 25px;
+    max-width: 440px;
+    padding: 35px 25px;
     text-align: center;
-    background: rgba(255,255,255,0.08);
-    border: 1px solid rgba(255,255,255,0.15);
+    background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,255,255,.15);
     border-radius: 25px;
     backdrop-filter: blur(15px);
-    box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+    box-shadow: 0 20px 50px rgba(0,0,0,.3);
 }
 
 .profile {
     width: 85px;
     height: 85px;
-    margin: auto auto 20px;
+    margin: 0 auto 20px;
     border-radius: 50%;
     display: flex;
     justify-content: center;
@@ -56,26 +57,34 @@ h1 {
 .description {
     color: #cbd5e1;
     font-size: 14px;
-    margin-bottom: 30px;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.section-title {
+    text-align: left;
+    font-size: 16px;
+    margin: 25px 0 12px;
+    color: #c4b5fd;
 }
 
 .link {
     display: flex;
     align-items: center;
     gap: 15px;
-    padding: 17px;
-    margin: 15px 0;
+    padding: 16px;
+    margin: 12px 0;
     text-decoration: none;
     color: white;
-    background: rgba(255,255,255,0.09);
-    border: 1px solid rgba(255,255,255,0.1);
+    background: rgba(255,255,255,.09);
+    border: 1px solid rgba(255,255,255,.1);
     border-radius: 15px;
-    transition: 0.3s;
+    transition: .3s;
 }
 
 .link:hover {
     transform: translateY(-4px);
-    background: rgba(255,255,255,0.17);
+    background: rgba(255,255,255,.17);
 }
 
 .icon {
@@ -84,9 +93,10 @@ h1 {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: rgba(255,255,255,0.12);
+    background: rgba(255,255,255,.12);
     border-radius: 12px;
     font-size: 23px;
+    flex-shrink: 0;
 }
 
 .link-text {
@@ -104,6 +114,18 @@ h1 {
     margin-top: 5px;
 }
 
+.about {
+    text-align: left;
+    padding: 20px;
+    background: rgba(255,255,255,.09);
+    border: 1px solid rgba(255,255,255,.1);
+    border-radius: 15px;
+    line-height: 1.8;
+    color: #e2e8f0;
+    font-size: 14px;
+    white-space: pre-line;
+}
+
 footer {
     margin-top: 30px;
     font-size: 12px;
@@ -116,47 +138,70 @@ footer {
 
 <div class="container">
 
-    <div class="profile">M</div>
+    <div class="profile">R</div>
 
-    <h1>My Links</h1>
+    <h1>RareFahim</h1>
 
     <p class="description">
-        Find my files and connect with me.
+        Welcome to my personal space.
+        Find my links and learn more about me.
     </p>
 
-    <!-- GOOGLE DRIVE LINK -->
-    <a class="link"
-       href="YOUR_GOOGLE_DRIVE_LINK"
-       target="_blank"
-       rel="noopener noreferrer">
+    <!-- SOCIAL & OTHER LINKS -->
 
+    <h3 class="section-title">My Links</h3>
+
+    <a class="link" href="https://drive.google.com/drive/folders/1pQLkcRYpWFe6-vpdkZ_FcQkrVgf_U3wf"
+       target="_blank" rel="noopener noreferrer">
         <div class="icon">📁</div>
-
         <div class="link-text">
             <strong>Google Drive</strong>
             <small>Access my shared files</small>
         </div>
     </a>
 
-    <!-- FACEBOOK PROFILE LINK -->
-    <a class="link"
-       href="YOUR_FACEBOOK_LINK"
-       target="_blank"
-       rel="noopener noreferrer">
-
+    <a class="link" href="YOUR_FACEBOOK_LINK"
+       target="_blank" rel="noopener noreferrer">
         <div class="icon">ⓕ</div>
-
         <div class="link-text">
             <strong>Facebook</strong>
-            <small>Visit my Facebook profile</small>
+            <small>Visit my profile</small>
         </div>
     </a>
 
+    <a class="link" href="https://wa.me/YOUR_WHATSAPP_NUMBER"
+       target="_blank" rel="noopener noreferrer">
+        <div class="icon">💬</div>
+        <div class="link-text">
+            <strong>WhatsApp</strong>
+            <small>Chat with me</small>
+        </div>
+    </a>
+
+    <!-- ABOUT ME -->
+
+    <h3 class="section-title">About Me</h3>
+
+    <div class="about">
+        <!-- WRITE YOUR DESCRIPTION HERE -->
+
+        Hello! I'm Fahim.
+
+        I'm a developer, creator and technology enthusiast.
+
+        I love exploring technology, creating websites,
+        experimenting with AI and gaming.
+
+        <!-- ADD MORE ABOUT YOURSELF HERE -->
+    </div>
+
     <footer>
         Thanks for visiting ❤️
+        <br><br>
+        © 2026 RareFahim
     </footer>
 
 </div>
 
 </body>
-  </html>
+</html>
